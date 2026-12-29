@@ -11,18 +11,6 @@ One container file holds **two completely independent encrypted folders** inside
 
 ---
 
-## Disclaimer
-
-**This project is non-commercial.**
-
-Tribute to the younger me. It happened in like, 2020-2022, the COVID pandemic period. He had a hard time dealing with his parents. Yeah, average Asian parents. One of their behaviors was secretly checking his laptop. If he put a password, they forced him to open the laptop for them to check. 
-
-So, he put a folder containing some WW2 content, some astronomy research, etc. and hid the folder containing manga, games, etc. in a safe place (C:\Program Files (x86)). He did this with the purpose of baiting his parents to blame him for wasting time on "nonsense hobbies" instead of studying for the high school entrance exam. Thus, he got away from getting caught wasting time on "absolutely unacceptable and toxic hobbies" aka reading Naruto and playing Minecraft lol. May sound stupid but istg if I got caught playing games I would be grounded for like 2-3 hours straight + get beaten up + threatened to starve me + threatened to block me from going to school.
-
-Those were the days. It's hard having such controlling parents, but at least I got the idea for building this shit.
-
----
-
 ## Layers of defense
 
 ```text
@@ -104,3 +92,16 @@ Migrates both Decoy and Real volumes into a larger fixed-size container while ke
 python vault.py analyze .\lecture_video.mp4
 ```
 
+---
+
+## Disclaimer
+
+**This project is non-commercial.**
+
+**Tribute to the younger me.** It happened in like, 2020-2022, the COVID pandemic period. He had a hard time dealing with his parents. Yeah, average Asian parents. One of their behaviors was secretly checking his laptop. If he put a password, they forced him to open the laptop for them to check. 
+
+As a solution for this issue, he put a folder containing some WW2 content, some astronomy research, etc. and hid the folder containing manga, games, etc. in a safe place (C:\Program Files (x86)). He did this with the purpose of baiting his parents to blame him for wasting time on "nonsense hobbies" instead of studying for the high school entrance exam. Thus, he got away from getting caught wasting time on "absolutely unacceptable and toxic hobbies" aka reading Naruto and playing Minecraft lol. May sound stupid but istg if I got caught playing games I would be grounded for like 2-3 hours straight + get beaten up + threatened to starve me + threatened to block me from going to school.
+
+Those were the days. It's hard having such controlling parents, but at least I got the idea for building this shit.
+
+So, if mom and dad is reading this, I don't blame you, or hate you, that wouldn't solve anything anymore. It's your way to take care of me, I get it, fair enough. But, that is not a valid reason to keep that a secret. Don't tell me that I'm ungrateful or anything. I have my full rights with my past.
