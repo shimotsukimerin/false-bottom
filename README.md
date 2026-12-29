@@ -100,7 +100,7 @@ python vault.py analyze .\lecture_video.mp4
 
 **Tribute to the younger me.** 
 <details>
-<summary>Origin story (2020–2022)</summary>
+<summary>Origin story</summary>
 
 It happened in like, 2020-2022, the COVID pandemic period. He had a hard time dealing with his parents. Yeah, average Asian parents. One of their behaviors was secretly checking his laptop. If he put a password, they forced him to open the laptop for them to check. 
 
